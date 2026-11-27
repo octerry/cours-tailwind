@@ -1,9 +1,4 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/public-sans';
+
 @tailwind base; @tailwind components; @tailwind utilities;
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900');
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-
-@theme {
-    --font-inter: "Inter", sans-serif;
-    --font-public: "Public Sans", sans-serif;
-}

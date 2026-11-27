@@ -2,7 +2,12 @@
 export default {
   content: [],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        inter: ['"Inter Variable"', "sans-serif"],
+        public: ['"Public Sans Variable"', "sans-serif"],
+      },
+    },
     colors: {
       primary: "#fff",
       secondary: "#EEF1FF",
@@ -17,10 +22,6 @@ export default {
       pink: "#FF00FB",
       white: "#fff",
       transparent: "transparent",
-    },
-    fontFamily: {
-      inter: ["Inter", 'sans-serif'],
-      public: ["Public Sans", 'sans-serif'],
     }
   },
   plugins: [],
